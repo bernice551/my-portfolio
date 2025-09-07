@@ -1,0 +1,11 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* HEADER */
+.navbar-nav .nav-links{
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+}
+
+/* HERO */

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="images/png" href="images/IMG_7417.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>My Portfolio</title>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold text-info" href="#">Majesty</a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active text-info" href="#hero">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-info" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-info" href="#skills">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-info" href="#portfolio">Portfolio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-info" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+
+ <section class="hero-section d-flex align-items-center text-info" 
+         style="min-height: 100vh; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('images/IMG_7417.jpg') no-repeat center center/cover;">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left: Text -->
+      <div class="col-lg-6 text-center text-lg-start">
+        <h1 class="display-3 fw-bold">Hi, I'm <br> Bernice Tay</h1>
+        <p class="lead">Web Developer | Virtual Assistant | Problem Solver</p>
+        <a href="#about" class="btn btn-info btn-lg mt-3">Know Me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5 text-white" 
+  style="background: linear-gradient(135deg, #0d1117, #0dcaf0);">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Image Section -->
+      <div class="col-md-5 text-center mb-4 mb-md-0">
+        <img src="images/pic3.png" alt="Bernice Tay" 
+             class="img-fluid rounded-3 shadow-lg border border-info">
+      </div>
+      
+      <!-- Text Section -->
+      <div class="col-md-7">
+        <h2 class="fw-bold mb-3 text-info">About Me</h2>
+        <p class="lead">
+          I’m <strong class="text-info">Bernice Tay</strong>, a passionate learner and aspiring 
+          <strong class="text-info">Computer Scientist</strong> currently pursuing my degree at UCC. 
+          My journey started with a strong foundation in mathematics and science, but my curiosity 
+          and drive led me into the world of <strong class="text-info">technology and web development</strong>.
+        </p>
+        <p>
+          Over the past few years, I’ve gained experience in 
+          <strong class="text-info">HTML, CSS, AI, C++, JavaScript and WordPress</strong>, 
+          and I’ve had the opportunity to participate in programs like the 
+          <strong class="text-info">AmaliTech Female Bootcamp</strong> and 
+          <strong class="text-info">ALX AI Career Essentials and Virtual Assistance</strong>. 
+          These experiences have sharpened my technical and soft skills, from 
+          <em class="text-info">problem-solving and strategic thinking</em> to 
+          <em class="text-info">teamwork and adaptability</em>.
+        </p>
+        <p>
+          Beyond coding, I also work as a <strong class="text-info">Virtual Assistant</strong>, 
+          helping businesses and professionals stay organized and productive. 
+          Being multilingual (English, Italian, Fantse, Twi, and Ewe) allows me to connect 
+          with diverse people and cultures.
+        </p>
+        <p class="mb-0">
+          I believe technology is not just about building websites or apps, but about 
+          <strong class="text-info">solving real-world problems</strong>. 
+          My goal is to grow into a versatile professional who contributes meaningfully in both 
+          <strong class="text-info">web development</strong> and 
+          <strong class="text-info">digital support services</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="py-5 bg-light">
+  <div class="container">
+    <div class="row">
+      <div class="col text-center mb-5">
+        <h2 class="fw-bold text-info">My Skills</h2>
+        <p class="text-muted">A blend of technical expertise and professional strengths</p>
+      </div>
+    </div>
+    
+    <div class="row">
+      <!-- Technical Skills -->
+      <div class="col-md-6 mb-4">
+        <h4 class="fw-bold mb-3">Technical Skills</h4>
+        
+        <p class="mb-1">HTML & CSS</p>
+        <div class="progress mb-3" style="height: 10px;">
+          <div class="progress-bar bg-info" role="progressbar" style="width: 85%;" 
+               aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+
+        <p class="mb-1">Python</p>
+        <div class="progress mb-3" style="height: 10px;">
+          <div class="progress-bar bg-info" role="progressbar" style="width: 75%;" 
+               aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+
+        <p class="mb-1">WordPress</p>
+        <div class="progress mb-3" style="height: 10px;">
+          <div class="progress-bar bg-info" role="progressbar" style="width: 75%;" 
+               aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+
+        <p class="mb-1">Bootstrap</p>
+        <div class="progress mb-3" style="height: 10px;">
+          <div class="progress-bar bg-info" role="progressbar" style="width: 80%;" 
+               aria-valuenow="83" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+
+      <!-- Professional Skills -->
+      <div class="col-md-6 mb-4">
+        <h4 class="fw-bold mb-3">Professional Skills</h4>
+        
+        <p class="mb-1">Virtual Assistance</p>
+        <div class="progress mb-3" style="height: 10px;">
+          <div class="progress-bar bg-success" role="progressbar" style="width: 90%;" 
+               aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+
+        <p class="mb-1">Teamwork & Collaboration</p>
+        <div class="progress mb-3" style="height: 10px;">
+          <div class="progress-bar bg-success" role="progressbar" style="width: 95%;" 
+               aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+
+        <p class="mb-1">Emotional Intelligence</p>
+        <div class="progress mb-3" style="height: 10px;">
+          <div class="progress-bar bg-success" role="progressbar" style="width: 85%;" 
+               aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+
+        <p class="mb-1">Adaptability</p>
+        <div class="progress mb-3" style="height: 10px;">
+          <div class="progress-bar bg-success" role="progressbar" style="width: 88%;" 
+               aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="py-5 bg-white">
+  <div class="container">
+    <div class="row">
+      <div class="col text-center mb-5">
+        <h2 class="fw-bold text-info">My Projects</h2>
+        <p class="text-muted">Here are some projects I’ve worked on recently</p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Project 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/project1.jpg" class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Personal Portfolio Website</h5>
+            <p class="card-text">A responsive portfolio built with HTML, CSS, and Bootstrap to showcase my work and skills.</p>
+            <a href="#" class="btn btn-info text-white">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/project2.jpg" class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">WordPress Business Site</h5>
+            <p class="card-text">A modern business website built with WordPress, focusing on clean design and user-friendly navigation.</p>
+            <a href="#" class="btn btn-info text-white">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/project3.jpg" class="card-img-top" alt="Project 3">
+          <div class="card-body">
+            <h5 class="card-title">Python Data Project</h5>
+            <p class="card-text">A Python project for data processing and visualization, showcasing problem-solving and analytical skills.</p>
+            <a href="#" class="btn btn-info text-white">View Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+ <section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="row">
+      <div class="col text-center mb-5">
+        <h2 class="fw-bold text-info">Contact Me</h2>
+        <p class="text-muted">Let’s connect! Feel free to reach out for collaborations, projects, or just a friendly chat.</p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Contact Info -->
+      <div class="col-md-5">
+        <div class="p-4 bg-white shadow-sm rounded-3 h-100">
+          <h5 class="fw-bold mb-3">Get in Touch</h5>
+          <p><i class="bi bi-envelope-fill text-info"></i> <strong>Email:</strong> bernicetay991@gmail.com.com</p>
+          <p><i class="bi bi-phone-fill text-info"></i> <strong>Phone:</strong> +233 257 739 719</p>
+          <p><i class="bi bi-geo-alt-fill text-info"></i> <strong>Location:</strong> Takoradi, Ghana</p>
+          <div class="mt-3">
+            <a href="#" class="me-3 text-info"><i class="bi bi-linkedin fs-4"></i></a>
+            <a href="#" class="me-3 text-info"><i class="bi bi-github fs-4"></i></a>
+            <a href="#" class="text-info"><i class="bi bi-twitter fs-4"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-md-7">
+        <div class="p-4 bg-white shadow-sm rounded-3">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Write your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-info text-white">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+ <footer class="bg-dark text-white py-4">
+  <div class="container">
+    <div class="row">
+      
+      <!-- About / Logo -->
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="text-info fw-bold">Bernice Tay</h5>
+        <p class="small">
+          Web Developer & Virtual Assistant. Passionate about building digital solutions and helping businesses thrive online.
+        </p>
+      </div>
+      
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+          <li><a href="#skills" class="text-white text-decoration-none">Skills</a></li>
+          <li><a href="#portfolio" class="text-white text-decoration-none">Portfolio</a></li>
+          <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Social Links -->
+      <div class="col-md-4">
+        <h5 class="fw-bold">Follow Me</h5>
+        <div class="d-flex">
+          <a href="#" class="me-3 text-info"><i class="bi bi-linkedin fs-4"></i></a>
+          <a href="#" class="me-3 text-info"><i class="bi bi-github fs-4"></i></a>
+          <a href="#" class="text-info"><i class="bi bi-twitter fs-4"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Line -->
+    <div class="text-center mt-4">
+      <p class="mb-0 small">&copy; 2025 Bernice Tay. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.min.js"></script>
+</body>
+</html>
